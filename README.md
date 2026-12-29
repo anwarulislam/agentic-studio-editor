@@ -7,8 +7,6 @@ and watch the film change. Then fix the details by hand and save it to your phon
 
 ## [Download the latest version](https://github.com/anwarulislam/agentic-studio-editor/releases/latest/download/agentic-studio.apk)
 
-The first version is not out yet. Until it is, this link does not work.
-
 [All versions](https://github.com/anwarulislam/agentic-studio-editor/releases) · [Website](https://anwar.bd/agentic-studio/)
 
 ## What you need
